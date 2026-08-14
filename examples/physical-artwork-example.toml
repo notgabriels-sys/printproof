@@ -1,0 +1,11 @@
+[job]
+title = "Example square sleeve insert"
+project = "Example Artist"
+requirements_basis = "Fictional production brief for a workflow demonstration; confirm the current printer specification directly."
+
+[print_spec]
+trim_width_mm = 120
+trim_height_mm = 120
+bleed_mm = 3
+minimum_ppi = 300
+allowed_formats = ["PNG", "JPEG", "TIFF"]
