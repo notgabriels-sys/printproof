@@ -93,3 +93,12 @@ allowed_formats = ["PNG", "JPEG", "TIFF"]
 ```
 
 The only runtime dependency is [Pillow](https://python-pillow.org/) for readable local image metadata. Printproof makes no network requests and includes no external upload, browser, shell-command, or destructive-file operation.
+
+---
+
+<!-- funnel-footer -->
+Part of a set of small, offline, local-first tools — [see all of them](https://github.com/notgabriels-sys).
+
+Free and open source: [theme-contrast](https://github.com/notgabriels-sys/theme-contrast) (WCAG contrast checking for colour themes) · [htmlshot](https://github.com/notgabriels-sys/htmlshot) (HTML → exact-size PNG/PDF) · [50 dark themes for Claude Code](https://github.com/notgabriels-sys/claude-code-50-dark-themes).
+
+Dark templates for documents, decks and app screens — [live demos](https://notgabriels-sys.github.io/dark-templates-demo/).
